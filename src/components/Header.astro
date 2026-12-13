@@ -41,6 +41,8 @@ const navItems = eventsNavItem
           href={item.href}
           class={item.highlight ? 'highlight' : undefined}
           aria-current={currentPath === item.href ? 'page' : undefined}
+          target={item.external ? '_blank' : undefined}
+          rel={item.external ? 'noopener noreferrer' : undefined}
         >
           {item.label}
         </a>

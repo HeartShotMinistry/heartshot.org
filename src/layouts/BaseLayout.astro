@@ -1,6 +1,7 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import MerchBanner from '../components/MerchBanner.astro';
 import { site } from '../data/site';
 import '../styles/global.css';
 
@@ -47,6 +48,7 @@ const socialDescription = description ?? site.tagline;
     />
   </head>
   <body>
+    <MerchBanner />
     <Header />
     <main>
       <slot />
