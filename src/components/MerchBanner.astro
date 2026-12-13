@@ -1,0 +1,54 @@
+---
+import { site } from '../data/site';
+---
+
+<div class="merch-banner">
+  <div class="container inner">
+    <p>{site.merch.bannerText}</p>
+    <a href={site.merch.url} target="_blank" rel="noopener noreferrer" class="cta">
+      {site.merch.bannerCta}
+      <span class="sr-only">(opens in a new tab)</span>
+    </a>
+  </div>
+</div>
+
+<style>
+  .merch-banner {
+    background: var(--color-maroon);
+    color: #fff;
+    font-size: 0.95rem;
+  }
+  .inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding-block: 0.6rem;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  p {
+    margin: 0;
+    font-weight: 500;
+  }
+  .cta {
+    color: var(--color-maroon);
+    background: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.25rem 0.9rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .cta:hover {
+    color: var(--color-maroon-dark);
+    background: var(--color-taupe-light);
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+</style>

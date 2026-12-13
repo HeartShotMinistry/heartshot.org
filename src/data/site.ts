@@ -1,5 +1,7 @@
 // Central place for site-wide facts and third-party endpoints.
 // Update phone/address/hours/social links here — every page pulls from this one source.
+const merchUrl = 'https://ghostfitsports.com/collections/heart-shot-ministry';
+
 export const site = {
   name: 'Heart Shot Ministry',
   tagline: 'A Heart for God is our Aim!',
@@ -8,14 +10,23 @@ export const site = {
   email: 'troy@heartshot.org',
   instagram: 'https://www.instagram.com/heartshotministry/',
 
+  // Year-round apparel webstore (Ghost Fit Sports). Apparel is drop-shipped
+  // directly to the customer. Powers the site-wide banner and the "Shop" nav link.
+  merch: {
+    url: merchUrl,
+    bannerText: 'Our new webstore is open year-round! Heart Shot apparel shipped straight to your door.',
+    bannerCta: 'Shop Now',
+  },
+
   nav: [
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about/' },
     { label: 'Forms', href: '/forms/' },
     { label: 'Donate', href: '/donate/' },
     { label: 'Subscribe', href: '/subscribe/' },
+    { label: 'Shop', href: merchUrl, external: true },
     { label: 'Contact', href: '/contact/' },
-  ],
+  ] as { label: string; href: string; external?: boolean }[],
 
   ranges: [
     {
